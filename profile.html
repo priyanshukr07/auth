@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Profile Page</h1>
+    <div></div>
+    <script>
+      const div = document.querySelector("div");
+
+      const display = (user_details) => {
+        const h1 = document.createElement("h1");
+        const i = document.createElement("i");
+        h1.textContent = user_details.username;
+        i.textContent = user_details.email;
+
+        div.append(h1, i);
+      };
+
+      const data = JSON.parse(localStorage.getItem("user"));
+
+      display(data);
+    </script>
+  </body>
+</html>
